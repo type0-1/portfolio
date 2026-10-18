@@ -7,6 +7,12 @@ export function Founder() {
       <RowList
         items={[
           {
+            title: "Co-Founder & CTO",
+            meta: "SAFENTIC · MAR 2025–JUN 2026",
+            logo: "/logos/safentic.png",
+            desc: "Runtime safety and compliance enforcement for AI agents.",
+          },
+          {
             title: "Founder in Residence",
             meta: "ENTREPRENEURS FIRST · SF BAY AREA · 2026",
             logo: "/logos/ef.png",

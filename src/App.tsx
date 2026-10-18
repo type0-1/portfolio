@@ -3,6 +3,7 @@ import { Education } from "./components/Education"
 import { Founder } from "./components/Founder"
 import { Hero } from "./components/Hero"
 import { Links } from "./components/Links"
+import { Publications } from "./components/Publications"
 import { Roblox } from "./components/Roblox"
 import { Status } from "./components/Status"
 
@@ -16,6 +17,7 @@ function App() {
         <Founder />
         <Competitions />
         <Education />
+        <Publications />
         <Links />
       </div>
       <footer className="border-t border-line py-6 text-center text-sm text-ink-dim">

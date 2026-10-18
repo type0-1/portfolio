@@ -14,6 +14,18 @@ export function Links() {
               </a>
             ),
           },
+          {
+            title: "LinkedIn",
+            meta: (
+              <a
+                href="https://ie.linkedin.com/in/samsonoloruntola"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/samsonoloruntola
+              </a>
+            ),
+          },
         ]}
       />
     </Section>

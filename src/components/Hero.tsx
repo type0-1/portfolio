@@ -18,7 +18,7 @@ export function Hero() {
         Samson Oloruntola
       </h1>
       <p data-reveal className="max-w-[52ch] text-[1.08rem] leading-relaxed text-ink-dim">
-        Building at Fidelity Investments. Previously shipped 15+ Roblox experiences that
+        SWE at Fidelity Investments. Previously shipped 15+ Roblox experiences that
         crossed a <b className="font-semibold text-ink">billion play sessions</b>, and spent
         time on the founder track at Entrepreneurs First.
       </p>
