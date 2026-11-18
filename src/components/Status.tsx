@@ -8,12 +8,12 @@ export function Status() {
         items={[
           {
             title: "Associate Software Engineer",
-            meta: "FIDELITY INVESTMENTS · HYBRID · AUG 2026–PRESENT",
+            meta: "FIDELITY INVESTMENTS · AUG 2026–PRESENT",
             logo: "/logos/fidelity.png",
           },
           {
             title: "Software Engineer Intern",
-            meta: "FIDELITY INVESTMENTS · HYBRID · MAR–AUG 2025",
+            meta: "FIDELITY INVESTMENTS · MAR–AUG 2025",
             logo: "/logos/fidelity.png",
           },
         ]}

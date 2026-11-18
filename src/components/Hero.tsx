@@ -9,7 +9,7 @@ export function Hero() {
         data-reveal
         className="font-mono text-xs font-medium tracking-wider text-ink-dim uppercase"
       >
-        [ Associate Software Engineer · Fidelity Investments ]
+        [ Software Engineer ]
       </p>
       <h1
         data-reveal
@@ -18,9 +18,9 @@ export function Hero() {
         Samson Oloruntola
       </h1>
       <p data-reveal className="max-w-[52ch] text-[1.08rem] leading-relaxed text-ink-dim">
-        SWE at Fidelity Investments. Previously shipped 15+ Roblox experiences that
-        crossed a <b className="font-semibold text-ink">billion play sessions</b>, and spent
-        time on the founder track at Entrepreneurs First.
+        SWE at Fidelity Investments. Worked on 15+ Roblox experiences that
+        crossed a <b className="font-semibold text-ink">billion play sessions</b>, spent
+        time as a founder at Entrepreneurs First.
       </p>
     </section>
   )

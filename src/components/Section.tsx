@@ -26,9 +26,7 @@ export function Section({ label, heading, children }: SectionProps) {
           {heading}
         </h2>
       )}
-      <div data-reveal className="flex flex-col gap-4">
-        {children}
-      </div>
+      <div className="flex flex-col gap-4">{children}</div>
     </section>
   )
 }

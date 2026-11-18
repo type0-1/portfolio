@@ -18,16 +18,23 @@ export function useSectionReveal<T extends HTMLElement>() {
     const targets = el.querySelectorAll<HTMLElement>("[data-reveal]")
     const items = targets.length > 0 ? Array.from(targets) : [el]
 
+    // Fixed per-item delay feels great for 3 items and crawls for 20+
+    // (a 0.08s/item stagger across a full icon grid takes >1s to finish),
+    // so the per-item delay shrinks as the list grows, capped at 0.6s total.
+    const maxTotalStagger = 0.6
+    const each =
+      items.length > 1 ? Math.min(0.08, maxTotalStagger / (items.length - 1)) : 0
+
     const ctx = gsap.context(() => {
       gsap.fromTo(
         items,
-        { opacity: 0, y: 16 },
+        { opacity: 0, y: 14 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.6,
+          duration: 0.5,
           ease: "power2.out",
-          stagger: 0.08,
+          stagger: { each, from: "start" },
           scrollTrigger: {
             trigger: el,
             start: "top 85%",

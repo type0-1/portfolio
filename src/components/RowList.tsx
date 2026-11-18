@@ -11,7 +11,7 @@ export function RowList({ items }: { items: RowItem[] }) {
   return (
     <ul className="m-0 flex list-none flex-col gap-5 p-0">
       {items.map((item, i) => (
-        <li key={i} className="flex flex-col gap-1">
+        <li key={i} data-reveal className="flex flex-col gap-1">
           <div className="flex flex-wrap items-baseline justify-between gap-4">
             <span className="flex items-center text-base font-semibold text-ink">
               {item.logo && (

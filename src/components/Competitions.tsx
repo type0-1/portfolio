@@ -32,7 +32,9 @@ export function Competitions() {
         ]}
       />
 
-      <p className="mt-2 text-sm font-semibold text-ink">Other hackathons</p>
+      <p data-reveal className="mt-2 text-sm font-semibold text-ink">
+        Other hackathons
+      </p>
       <RowList
         items={[
           {

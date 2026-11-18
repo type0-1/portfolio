@@ -3,7 +3,7 @@ import { Section } from "./Section"
 
 function Stat({ value, label }: { value: string; label: string }) {
   return (
-    <div className="flex flex-col gap-1">
+    <div data-reveal className="flex flex-col gap-1">
       <div className="font-mono text-[clamp(1.4rem,3.2vw,1.9rem)] font-semibold tabular-nums text-ink">
         {value}
       </div>
@@ -15,8 +15,8 @@ function Stat({ value, label }: { value: string; label: string }) {
 export function Roblox() {
   return (
     <Section label="Roblox" heading="Shipped at a billion-session scale">
-      <p className="max-w-[62ch] text-[0.98rem] leading-relaxed text-ink-dim">
-        Freelance Roblox developer, 2018–2026. Worked with independent clients on 3D
+      <p data-reveal className="max-w-[62ch] text-[0.98rem] leading-relaxed text-ink-dim">
+        Roblox developer, 2018–2026. Worked with independent clients on 3D
         modeling, map design, and gameplay systems.
       </p>
 
@@ -32,6 +32,7 @@ export function Roblox() {
         {robloxGames.map((game) => (
           <a
             key={game.id}
+            data-reveal
             href={`https://www.roblox.com/games/${game.placeId}`}
             target="_blank"
             rel="noopener noreferrer"
@@ -50,9 +51,17 @@ export function Roblox() {
         ))}
       </div>
 
-      <p className="font-mono text-[0.68rem] tracking-wide text-ink-dim">
-        all 18 shipped experiences, direct from Roblox
-      </p>
+      <div data-reveal className="flex items-center gap-4 border-t border-line pt-6">
+        <img
+          src="/roblox-extra/dominus-legends-toy.png"
+          alt="Roblox Action Collection: Dominus Legends — Ultimate Dominus Legend figure pack, retail packaging"
+          className="w-24 shrink-0 rounded border border-line"
+        />
+        <p className="text-sm leading-relaxed text-ink-dim">
+          One release, <span className="font-semibold text-ink">Dominus Legends</span>, spun
+          off into a licensed toy line — sold at Walmart and Amazon.
+        </p>
+      </div>
     </Section>
   )
 }
